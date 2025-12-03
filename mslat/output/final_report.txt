@@ -1,0 +1,43 @@
+System Health Report
+----------------------
+===== System Health Report =====
+
+[CPU Load]
+%Cpu(s): 31.8 us, 27.3 sy,  0.0 ni, 40.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+[Memory Usage]
+               total        used        free      shared  buff/cache   available
+Mem:           8.5Gi       3.7Gi       2.3Gi       165Mi       2.1Gi       4.8Gi
+Swap:             0B          0B          0B
+
+[Disk Usage]
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           870M  1.6M  869M   1% /run
+/dev/sda2        39G  7.1G   30G  20% /
+tmpfs           4.3G   52M  4.2G   2% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           870M  2.6M  868M   1% /run/user/1000
+
+[Directory Space Used (du -sh /var/log)]
+147M	/var/log
+
+[System Uptime]
+ 18:14:04 up  2:17,  1 user,  load average: 0.38, 0.46, 0.44
+
+
+Process List
+------------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  23204 14300 ?        Ss   15:56   0:02 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    15:56   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    15:56   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   15:56   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   15:56   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   15:56   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   15:56   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   15:56   0:00 [kworker/R-netns]
+root          11  0.0  0.0      0     0 ?        I<   15:56   0:00 [kworker/0:0H-kblockd]
+
+Log Summary
+-----------
+ERROR: Failed to connect to database
